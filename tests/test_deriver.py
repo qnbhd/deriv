@@ -1,6 +1,6 @@
 import ast
 
-import pytest
+import pytest  # type: ignore[import-not-found]
 
 from deriv import Deriver
 
